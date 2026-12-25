@@ -9,7 +9,7 @@ First responder by day, vibecoding by night. Building open-source tools for the 
 
 ---
 
-<a href="https://buymeacoffee.com/takwerx">
-  <img src="takcoffee.png" alt="Buy Me A Coffee" height="150"><br>
+<a href="https://www.thetaksyndicate.org/support/">
+  <img src="takcoffee.png" alt="A latte with the TAK shield in the foam" height="150"><br>
   <b>Buy me a coffee</b>
 </a>
